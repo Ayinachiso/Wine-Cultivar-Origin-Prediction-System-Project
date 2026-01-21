@@ -1,1 +1,16 @@
 .venv/
+env/
+ENV/
+venv/
+env.bak/
+venv.bak/
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+.ipynb_checkpoints
+WineCultivar_hosted_webGUI_link.txt
